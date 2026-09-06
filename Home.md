@@ -1,6 +1,6 @@
 # WindowsAccessControl
 
-<sup>*WindowsAccessControl v0.2.0-preview0003*</sup>
+<sup>*WindowsAccessControl v0.2.0*</sup>
 
 `WindowsAccessControl` is a Windows PowerShell module for pipeline-first
 management of Windows security descriptors. Its filesystem, registry-key,
