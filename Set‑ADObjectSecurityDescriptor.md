@@ -5,9 +5,9 @@ Sets DACL descriptors on bounded Active Directory objects.
 
 ```
 Set-ADObjectSecurityDescriptor [-Server <String>] [-DistinguishedName] <Object[]>
- -AllowedBaseDistinguishedName <String> -Sddl <String> [-Credential <PSCredential>] [-TimeoutSeconds <Int32>]
- [-ThrottleLimit <Int32>] [-PassThru] [-WhatIf] [-Confirm]
- [<CommonParameters>]
+ -AllowedBaseDistinguishedName <String> -Sddl <String> [-ExpectedObjectGuid <Guid>]
+ [-Credential <PSCredential>] [-TimeoutSeconds <Int32>] [-ThrottleLimit <Int32>] [-PassThru]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -67,6 +67,23 @@ Required: True
 Position: 1
 Default value: None
 Accept pipeline input: True (ByPropertyName, ByValue)
+Accept wildcard characters: False
+```
+
+### -ExpectedObjectGuid
+Requires the target to retain this immutable object GUID.
+Restore uses
+this value to reject a distinguished name reused after preparation.
+
+```yaml
+Type: Guid
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: [guid]::Empty
+Accept pipeline input: False
 Accept wildcard characters: False
 ```
 
